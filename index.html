@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Компания «СЕТИ» — Электромонтаж и строительство</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body class="page">
+  <!-- Шапка сайта и навигация -->
+  <header class="header">
+    <div class="container header__inner">
+      <!-- Логотип компании «СЕТИ» -->
+      <a class="logo" href="index.html" aria-label="Компания СЕТИ — На главную">
+        <span class="logo__box">С</span>
+        <span class="logo__text-group">
+          <span class="logo__title">СЕТИ</span>
+          <span class="logo__subtitle">Электромонтаж и строительство</span>
+        </span>
+      </a>
+
+      <button class="header__burger" id="header-burger" type="button" aria-controls="header-nav" aria-expanded="false">
+        Меню <span aria-hidden="true">☰</span>
+      </button>
+
+      <nav class="header__nav" id="header-nav" aria-label="Основная навигация">
+        <ul class="header__menu">
+          <li class="header__item">
+            <a class="header__link header__link--active" href="index.html" aria-current="page">Главная</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="services.html">Услуги</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="portfolio.html">Примеры работ</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="calculator.html">Калькулятор</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="guarantees.html">Гарантии</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="contacts.html">Контакты</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a class="header__phone" href="tel:+78005553590">8 (800) 555-35-90</a>
+        <button class="button button--primary button--sm" type="button" data-open-modal="Вызов инженера на замер">
+          Заказать расчёт
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- Первый экран главной страницы -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="hero__tag">Инженерно-строительная компания «СЕТИ»</span>
+          <h1 class="hero__title">Профессиональный электромонтаж и капитальное строительство под ключ</h1>
+          <p class="hero__text">
+            Проектируем и монтируем силовые электросети до 10 кВ, собираем щитовое оборудование ВРУ/ГРЩ и возводим жилые, коммерческие и промышленные здания с официальной гарантией по договору до 10 лет.
+          </p>
+          <div class="hero__buttons">
+            <a class="button button--white" href="calculator.html">Рассчитать стоимость</a>
+            <a class="button button--outline-white" href="portfolio.html">Смотреть объекты</a>
+          </div>
+          <div class="hero__metrics">
+            <div class="hero__metric-card">
+              <span class="hero__metric-val">12+ лет</span>
+              <span class="hero__metric-lbl">на рынке строительства и сетей</span>
+            </div>
+            <div class="hero__metric-card">
+              <span class="hero__metric-val">340+</span>
+              <span class="hero__metric-lbl">сданных объектов</span>
+            </div>
+            <div class="hero__metric-card">
+              <span class="hero__metric-val">10 лет</span>
+              <span class="hero__metric-lbl">гарантия по договору</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__image-frame">
+            <img class="hero__image" src="images/hero-main.jpg" alt="Распределительные щиты в производственном цехе">
+            <div class="hero__image-caption">
+              <strong>Допуск СРО и электролаборатория</strong>
+              <span>Собственный штат инженеров ПТО, прорабов и электромонтажников 5–6 разряда</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Направления работы компании -->
+    <section class="section">
+      <div class="container">
+        <div class="section__header">
+          
+          <span class="section__badge">Профиль компании</span>
+          <h2 class="section__title">Направления работы компании «СЕТИ»</h2>
+          <p class="section__subtitle">
+            Выполняем как отдельные электромонтажные или общестроительные подряды, так и полное возведение здания от фундамента до ввода в эксплуатацию.
+          </p>
+        </div>
+
+        <div class="directions">
+          <!-- Карточка 1: Электромонтаж -->
+          <article class="directions__card">
+            <div class="directions__header">
+              <span class="directions__code">01 / ЭОМ</span>
+              <h3 class="directions__title">Электромонтажные работы</h3>
+            </div>
+            <p class="directions__desc">
+              Полный цикл внутренней и наружной электрификации квартир, загородных коттеджей, складов, торговых центров и производственных цехов.
+            </p>
+            <ul class="directions__list">
+              <li class="directions__item">Сборка и монтаж щитов ВРУ, ГРЩ, АВР, ЩО и шкафов автоматики</li>
+              <li class="directions__item">Прокладка кабельных линий в лотках, трубах, штробах и траншеях</li>
+              <li class="directions__item">Монтаж контура заземления, молниезащиты и систем уравнивания потенциалов</li>
+              <li class="directions__item">Пусконаладка и испытания собственной электролабораторией с протоколами</li>
+            </ul>
+            <div class="directions__footer">
+              <a class="button button--primary" href="services.html">Все услуги электромонтажа</a>
+              <a class="button button--outline" href="calculator.html">Смета на электрику</a>
+            </div>
+          </article>
+
+          <!-- Карточка 2: Строительство -->
+          <article class="directions__card">
+            <div class="directions__header">
+              <span class="directions__code">02 / КЖ и АР</span>
+              <h3 class="directions__title">Капитальное строительство</h3>
+            </div>
+            <p class="directions__desc">
+              Возведение частных каменных и монолитных домов, малоэтажных коммерческих зданий, ангаров, технопарков и реконструкция сооружений.
+            </p>
+            <ul class="directions__list">
+              <li class="directions__item">Устройство монолитных фундаментов (плита, ростверк, ленточный, свайный)</li>
+              <li class="directions__item">Возведение несущих стен из газобетона, керамических блоков, кирпича и металлокаркаса</li>
+              <li class="directions__item">Монтаж плоских и скатных кровель, фасадные и теплоизоляционные работы</li>
+              <li class="directions__item">Черновая и чистовая инженерно-техническая подготовка помещений под ключ</li>
+            </ul>
+            <div class="directions__footer">
+              <a class="button button--primary" href="services.html">Строительные услуги</a>
+              <a class="button button--outline" href="calculator.html">Смета на строительство</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Условия и контроль работ -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__badge">Стандарты работы</span>
+          <h2 class="section__title">Условия и контроль</h2>
+          <p class="section__subtitle">
+            Переключайте вкладки ниже, чтобы ознакомиться с тем, как устроен инженерный контроль и ценообразование в нашей компании.
+          </p>
+        </div>
+
+        <div class="advantages">
+          <div class="advantages__tabs" role="group" aria-label="Условия работы">
+            <button class="advantages__tab advantages__tab--active" type="button" data-adv-tab="norms" aria-controls="adv-panel" aria-pressed="true">
+              Строго по ГОСТ и ПУЭ-7
+            </button>
+            <button class="advantages__tab" type="button" data-adv-tab="fixed" aria-controls="adv-panel" aria-pressed="false">
+              Фиксированная смета
+            </button>
+            <button class="advantages__tab" type="button" data-adv-tab="supply" aria-controls="adv-panel" aria-pressed="false">
+              Прямые поставки материалов
+            </button>
+            <button class="advantages__tab" type="button" data-adv-tab="stages" aria-controls="adv-panel" aria-pressed="false">
+              Поэтапная оплата по актам
+            </button>
+          </div>
+
+          <div class="advantages__panel" id="adv-panel">
+            <h3 class="advantages__panel-title" id="adv-title" aria-live="polite">Инженерный контроль по ПУЭ-7, СП и ГОСТ</h3>
+            <p class="advantages__panel-text" id="adv-text">
+              Каждый узел проходит трёхуровневую приёмку: прорабом участка, инженером технического надзора и электролабораторией. Мы используем только сертифицированный кабель ГОСТ (ВВГнг-LS, ППГнг-HF) и бетон заводского изготовления с паспортами качества каждой партии.
+            </p>
+            <div class="advantages__highlights" id="adv-list">
+              <div class="advantages__highlight-box">Акт скрытых работ на каждый этап</div>
+              <div class="advantages__highlight-box">Тепловизионный контроль щитов</div>
+              <div class="advantages__highlight-box">Исполнительная схема в подарок</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Этапы работы -->
+    <section class="section">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__badge">Регламент</span>
+          <h2 class="section__title">Порядок работы</h2>
+        </div>
+
+        <div class="workflow">
+          <div class="workflow__step">
+            <span class="workflow__num">01</span>
+            <h3 class="workflow__title">Заявка и выезд инженера</h3>
+            <p class="workflow__text">Бесплатно выезжаем на участок или объект, проводим замеры, оцениваем выделенную мощность и грунты.</p>
+          </div>
+          <div class="workflow__step">
+            <span class="workflow__num">02</span>
+            <h3 class="workflow__title">Проект и твёрдая смета</h3>
+            <p class="workflow__text">Составляем детальный проект ЭОМ/КЖ и поштучную ведомость материалов. Фиксируем итоговую сумму в договоре.</p>
+          </div>
+          <div class="workflow__step">
+            <span class="workflow__num">03</span>
+            <h3 class="workflow__title">Комплектация объекта</h3>
+            <p class="workflow__text">Закупаем и доставляем кабельную продукцию, автоматику, арматуру и стройматериалы по оптовым ценам.</p>
+          </div>
+          <div class="workflow__step">
+            <span class="workflow__num">04</span>
+            <h3 class="workflow__title">Производство работ</h3>
+            <p class="workflow__text">Выполняем монтаж и строительство точно по графику с еженедельными фото- и видеоотчётами в мессенджер.</p>
+          </div>
+          <div class="workflow__step">
+            <span class="workflow__num">05</span>
+            <h3 class="workflow__title">Испытания и сдача по акту</h3>
+            <p class="workflow__text">Проводим пусконаладку, лабораторные замеры сопротивления изоляции и передаём гарантийный сертификат.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+  </main>
+
+  <!-- Подвал сайта -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col">
+          <a class="logo" href="index.html">
+            <span class="logo__box">С</span>
+            <span class="logo__text-group">
+              <span class="logo__title">СЕТИ</span>
+              <span class="logo__subtitle">Электромонтаж и строительство</span>
+            </span>
+          </a>
+          <p class="footer__desc">
+            Проектирование, промышленный и частный электромонтаж, строительство зданий и инженерных сооружений под ключ по стандартам ПУЭ и ГОСТ.
+          </p>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Разделы сайта</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="index.html">О компании «СЕТИ»</a></li>
+            <li><a class="footer__link" href="services.html">Каталог услуг</a></li>
+            <li><a class="footer__link" href="portfolio.html">Примеры работ</a></li>
+            <li><a class="footer__link" href="calculator.html">Калькулятор услуг</a></li>
+            <li><a class="footer__link" href="guarantees.html">Гарантии и допуски</a></li>
+            <li><a class="footer__link" href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Направления</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="services.html">Сборка щитов ВРУ и ГРЩ</a></li>
+            <li><a class="footer__link" href="services.html">Электромонтаж в коттеджах</a></li>
+            <li><a class="footer__link" href="services.html">Монолитное строительство</a></li>
+            <li><a class="footer__link" href="services.html">Малоэтажные дома под ключ</a></li>
+            <li><a class="footer__link" href="services.html">Промышленные кабельные трассы</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Контактный центр</h3>
+          <p class="footer__contact-item"><strong>Тел.:</strong> <a href="tel:+78005553590">8 (800) 555-35-90</a></p>
+          <p class="footer__contact-item"><strong>Почта:</strong> <a href="mailto:info@seti-eng.ru">info@seti-eng.ru</a></p>
+          <p class="footer__contact-item"><strong>Офис:</strong> г. Владимир, ул. Производственная, д. 14, корп. 2</p>
+          <p class="footer__contact-item"><strong>Режим:</strong> Пн–Сб с 08:00 до 20:00</p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 ООО «СЕТИ». Все права защищены.</span>
+        <span>Лицензия СРО № С-194-33-0842 • Работаем по ГОСТ и ПУЭ-7</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Окно заявки -->
+  <dialog class="modal" id="request-modal" aria-labelledby="modal-title" aria-describedby="modal-note">
+    <div class="modal__dialog">
+      <div class="modal__header">
+        <h2 class="modal__title" id="modal-title">Заявка инженеру «СЕТИ»</h2>
+        <button class="modal__close" id="modal-close" type="button" aria-label="Закрыть">×</button>
+      </div>
+      <p class="modal__note" id="modal-note">
+        Демо-форма: данные не отправляются. Для заявки звоните <a href="tel:+78005553590">8 (800) 555-35-90</a>.
+      </p>
+      <form class="modal__form" id="modal-request-form" method="dialog" data-demo-request>
+        <div class="form-field">
+          <label class="form-field__label" for="modal-topic">Тема обращения</label>
+          <input class="form-field__input" id="modal-topic" name="topic" type="text" value="Консультация и расчёт сметы">
+        </div>
+        <div class="form-field">
+          <label class="form-field__label" for="modal-name">Ваше имя</label>
+          <input class="form-field__input" id="modal-name" name="name" type="text" autocomplete="name" placeholder="Например: Александр" data-request-name required autofocus>
+        </div>
+        <div class="form-field">
+          <label class="form-field__label" for="modal-phone">Телефон для связи</label>
+          <input class="form-field__input" id="modal-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (900) 000-00-00" required>
+        </div>
+        <button class="button button--primary button--full" type="submit">
+          Проверить заполнение
+        </button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Всплывающее уведомление -->
+  <div class="toast" id="seti-toast" role="status" aria-live="polite"></div>
+
+  <script src="js/common.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>

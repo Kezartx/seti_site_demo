@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — Компания «СЕТИ»</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/contacts.css">
+</head>
+<body class="page">
+  <!-- Шапка сайта и навигация -->
+  <header class="header">
+    <div class="container header__inner">
+      <!-- Логотип компании «СЕТИ» -->
+      <a class="logo" href="index.html" aria-label="Компания СЕТИ — На главную">
+        <span class="logo__box">С</span>
+        <span class="logo__text-group">
+          <span class="logo__title">СЕТИ</span>
+          <span class="logo__subtitle">Электромонтаж и строительство</span>
+        </span>
+      </a>
+
+      <button class="header__burger" id="header-burger" type="button" aria-controls="header-nav" aria-expanded="false">
+        Меню <span aria-hidden="true">☰</span>
+      </button>
+
+      <nav class="header__nav" id="header-nav" aria-label="Основная навигация">
+        <ul class="header__menu">
+          <li class="header__item">
+            <a class="header__link" href="index.html">Главная</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="services.html">Услуги</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="portfolio.html">Примеры работ</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="calculator.html">Калькулятор</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="guarantees.html">Гарантии</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link header__link--active" href="contacts.html" aria-current="page">Контакты</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a class="header__phone" href="tel:+78005553590">8 (800) 555-35-90</a>
+        <button class="button button--primary button--sm" type="button" data-open-modal="Вызов инженера на замер">
+          Заказать расчёт
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- Заголовок и описание страницы -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="page-hero__breadcrumbs" aria-label="Путь к странице">
+          <a href="index.html">Главная</a> / <span aria-current="page">Контакты</span>
+        </nav>
+        <h1 class="page-hero__title">Контакты и инженерный офис «СЕТИ»</h1>
+        <p class="page-hero__desc">
+          Свяжитесь с нами для бесплатного выезда инженера на ваш участок или объект, расчёта сметы по проекту или согласования графика работ.
+        </p>
+      </div>
+    </section>
+
+    <!-- Контакты и форма обратной связи -->
+    <section class="section">
+      <div class="container">
+        <div class="contacts">
+          <!-- Левая часть: Отделы и переключение филиалов -->
+          <div class="contacts__info">
+            <h2 class="contacts__heading">Офисы и производственная база</h2>
+
+            <div class="contacts__office-tabs" role="group" aria-label="Выбор подразделения">
+              <button class="contacts__office-btn contacts__office-btn--active" type="button" data-office="hq" aria-pressed="true" aria-controls="office-details-card">
+                Центральный офис и ПТО
+              </button>
+              <button class="contacts__office-btn" type="button" data-office="shop" aria-pressed="false" aria-controls="office-details-card">
+                Цех сборки щитов ВРУ/ГРЩ
+              </button>
+              <button class="contacts__office-btn" type="button" data-office="lab" aria-pressed="false" aria-controls="office-details-card">
+                Электролаборатория
+              </button>
+            </div>
+
+            <div class="contacts__card" id="office-details-card">
+              <h3 class="contacts__card-title" id="office-title" aria-live="polite">Центральный инженерный офис и отдел ПТО</h3>
+              <p class="contacts__card-row"><strong>Адрес:</strong> <span id="office-address">г. Владимир, ул. Производственная, д. 14, корп. 2, офис 305</span></p>
+              <p class="contacts__card-row"><strong>Телефон:</strong> <a id="office-phone" href="tel:+78005553590">8 (800) 555-35-90 (доб. 1 — расчёт смет)</a></p>
+              <p class="contacts__card-row"><strong>Электронная почта:</strong> <a id="office-email" href="mailto:pto@seti-eng.ru">pto@seti-eng.ru</a></p>
+              <p class="contacts__card-row"><strong>График работы:</strong> <span id="office-hours">Пн–Сб: 08:00–20:00, Вс — дежурный инженер по записи</span></p>
+            </div>
+
+            <div class="contacts__requisites">
+              <h3 class="contacts__req-title">Юридические реквизиты ООО «СЕТИ»</h3>
+              <p class="contacts__req-text">
+                ИНН 3328019482 / КПП 332801001 • ОГРН 1143328004910<br>
+                Допуск СРО в строительстве и проектировании № С-194-33-0842.<br>
+                Работаем с НДС 20%, без НДС (УСН) и с физическими лицами по официальному договору.
+              </p>
+            </div>
+          </div>
+
+          <!-- Правая часть: Форма обратной связи -->
+          <div class="contacts__form-box">
+            <h2 class="contacts__heading">Написать главному инженеру</h2>
+            <p class="contacts__form-sub" id="contacts-form-note">
+              Демо-форма: данные не отправляются. Для заявки напишите в отдел ПТО: <a href="mailto:pto@seti-eng.ru">pto@seti-eng.ru</a>.
+            </p>
+            <form class="contacts__form" id="contacts-page-form" aria-describedby="contacts-form-note" data-demo-request>
+              <div class="form-field">
+                <label class="form-field__label" for="contact-name">Ваше имя или организация *</label>
+                <input class="form-field__input" id="contact-name" type="text" autocomplete="name" placeholder="Иван Петров / ООО «ТехСтрой»" data-request-name required>
+              </div>
+              <div class="form-field">
+                <label class="form-field__label" for="contact-phone">Телефон для связи *</label>
+                <input class="form-field__input" id="contact-phone" type="tel" autocomplete="tel" placeholder="+7 (900) 000-00-00" required>
+              </div>
+              <div class="form-field">
+                <label class="form-field__label" for="contact-direction">Интересующее направление</label>
+                <select class="form-field__select" id="contact-direction">
+                  <option value="Электромонтаж">Электромонтаж и щиты</option>
+                  <option value="Строительство">Строительство</option>
+                  <option value="Комплекс под ключ">Комплекс под ключ</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label class="form-field__label" for="contact-message">Описание задачи или параметры объекта</label>
+                <textarea class="form-field__textarea" id="contact-message" rows="4" placeholder="Укажите ориентировочную площадь, адрес объекта и желаемые сроки начала работ..."></textarea>
+              </div>
+              <button class="button button--primary button--full" type="submit">
+                Проверить заполнение
+              </button>
+              <div class="contacts__form-status" id="contacts-form-status" role="status"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+  </main>
+
+  <!-- Подвал сайта -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col">
+          <a class="logo" href="index.html">
+            <span class="logo__box">С</span>
+            <span class="logo__text-group">
+              <span class="logo__title">СЕТИ</span>
+              <span class="logo__subtitle">Электромонтаж и строительство</span>
+            </span>
+          </a>
+          <p class="footer__desc">
+            Проектирование, промышленный и частный электромонтаж, строительство зданий и инженерных сооружений под ключ по стандартам ПУЭ и ГОСТ.
+          </p>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Разделы сайта</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="index.html">О компании «СЕТИ»</a></li>
+            <li><a class="footer__link" href="services.html">Каталог услуг</a></li>
+            <li><a class="footer__link" href="portfolio.html">Примеры работ</a></li>
+            <li><a class="footer__link" href="calculator.html">Калькулятор услуг</a></li>
+            <li><a class="footer__link" href="guarantees.html">Гарантии и допуски</a></li>
+            <li><a class="footer__link" href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Направления</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="services.html">Сборка щитов ВРУ и ГРЩ</a></li>
+            <li><a class="footer__link" href="services.html">Электромонтаж в коттеджах</a></li>
+            <li><a class="footer__link" href="services.html">Монолитное строительство</a></li>
+            <li><a class="footer__link" href="services.html">Малоэтажные дома под ключ</a></li>
+            <li><a class="footer__link" href="services.html">Промышленные кабельные трассы</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Контактный центр</h3>
+          <p class="footer__contact-item"><strong>Тел.:</strong> <a href="tel:+78005553590">8 (800) 555-35-90</a></p>
+          <p class="footer__contact-item"><strong>Почта:</strong> <a href="mailto:info@seti-eng.ru">info@seti-eng.ru</a></p>
+          <p class="footer__contact-item"><strong>Офис:</strong> г. Владимир, ул. Производственная, д. 14, корп. 2</p>
+          <p class="footer__contact-item"><strong>Режим:</strong> Пн–Сб с 08:00 до 20:00</p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 ООО «СЕТИ». Все права защищены.</span>
+        <span>Лицензия СРО № С-194-33-0842 • Работаем по ГОСТ и ПУЭ-7</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Окно заявки -->
+  <dialog class="modal" id="request-modal" aria-labelledby="modal-title" aria-describedby="modal-note">
+    <div class="modal__dialog">
+      <div class="modal__header">
+        <h2 class="modal__title" id="modal-title">Заявка инженеру «СЕТИ»</h2>
+        <button class="modal__close" id="modal-close" type="button" aria-label="Закрыть">×</button>
+      </div>
+      <p class="modal__note" id="modal-note">
+        Демо-форма: данные не отправляются. Для заявки звоните <a href="tel:+78005553590">8 (800) 555-35-90</a>.
+      </p>
+      <form class="modal__form" id="modal-request-form" method="dialog" data-demo-request>
+        <div class="form-field">
+          <label class="form-field__label" for="modal-topic">Тема обращения</label>
+          <input class="form-field__input" id="modal-topic" name="topic" type="text" value="Консультация и расчёт сметы">
+        </div>
+        <div class="form-field">
+          <label class="form-field__label" for="modal-name">Ваше имя</label>
+          <input class="form-field__input" id="modal-name" name="name" type="text" autocomplete="name" placeholder="Например: Александр" data-request-name required autofocus>
+        </div>
+        <div class="form-field">
+          <label class="form-field__label" for="modal-phone">Телефон для связи</label>
+          <input class="form-field__input" id="modal-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (900) 000-00-00" required>
+        </div>
+        <button class="button button--primary button--full" type="submit">
+          Проверить заполнение
+        </button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Всплывающее уведомление -->
+  <div class="toast" id="seti-toast" role="status" aria-live="polite"></div>
+
+  <script src="js/common.js"></script>
+  <script src="js/contacts.js"></script>
+</body>
+</html>

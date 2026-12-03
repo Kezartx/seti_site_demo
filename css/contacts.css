@@ -1,0 +1,119 @@
+/* ==========================================================================
+   ФАЙЛ: css/contacts.css
+   НАЗНАЧЕНИЕ: Стили контактов и формы обратной связи
+   ========================================================================== */
+
+.contacts {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 32px;
+  align-items: start;
+}
+
+.contacts__heading {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--color-primary);
+  margin-bottom: 16px;
+}
+
+.contacts__office-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.contacts__office-btn {
+  padding: 10px 14px;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-primary-dark);
+  border-radius: var(--radius-base);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.contacts__office-btn--active {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border-color: var(--color-primary);
+}
+
+.contacts__card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-primary-dark);
+  border-radius: var(--radius-md);
+  padding: min(24px, var(--panel-padding));
+  margin-bottom: 20px;
+  box-shadow: none;
+}
+
+.contacts__card-title {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--color-primary);
+  margin-bottom: 12px;
+}
+
+.contacts__card-row {
+  font-size: 14.5px;
+  margin-bottom: 8px;
+}
+
+.contacts__card-row a,
+.contacts__form-sub a {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.contacts__requisites {
+  background-color: var(--color-bg-alt);
+  border: 1px solid var(--color-primary-dark);
+  border-radius: var(--radius-base);
+  padding: min(20px, var(--panel-padding));
+}
+
+.contacts__req-title {
+  font-size: 16px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.contacts__req-text {
+  font-size: 13.5px;
+  color: var(--color-text-muted);
+}
+
+.contacts__form-box {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-primary-dark);
+  border-radius: var(--radius-md);
+  padding: var(--panel-padding);
+  box-shadow: none;
+}
+
+.contacts__form-sub {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  margin-bottom: 18px;
+}
+
+.contacts__form-status {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-success);
+}
+
+.contacts__form-status:not(:empty) {
+  margin-top: 12px;
+}
+
+@media (max-width: 860px) {
+  .contacts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

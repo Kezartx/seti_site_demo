@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор стоимости — Компания «СЕТИ»</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/calculator.css">
+</head>
+<body class="page">
+  <!-- Шапка сайта и навигация -->
+  <header class="header">
+    <div class="container header__inner">
+      <!-- Логотип компании «СЕТИ» -->
+      <a class="logo" href="index.html" aria-label="Компания СЕТИ — На главную">
+        <span class="logo__box">С</span>
+        <span class="logo__text-group">
+          <span class="logo__title">СЕТИ</span>
+          <span class="logo__subtitle">Электромонтаж и строительство</span>
+        </span>
+      </a>
+
+      <button class="header__burger" id="header-burger" type="button" aria-controls="header-nav" aria-expanded="false">
+        Меню <span aria-hidden="true">☰</span>
+      </button>
+
+      <nav class="header__nav" id="header-nav" aria-label="Основная навигация">
+        <ul class="header__menu">
+          <li class="header__item">
+            <a class="header__link" href="index.html">Главная</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="services.html">Услуги</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="portfolio.html">Примеры работ</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link header__link--active" href="calculator.html" aria-current="page">Калькулятор</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="guarantees.html">Гарантии</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="contacts.html">Контакты</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a class="header__phone" href="tel:+78005553590">8 (800) 555-35-90</a>
+        <button class="button button--primary button--sm" type="button" data-open-modal="Вызов инженера на замер">
+          Заказать расчёт
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- Заголовок и описание страницы -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="page-hero__breadcrumbs" aria-label="Путь к странице">
+          <a href="index.html">Главная</a> / <span aria-current="page">Калькулятор услуг</span>
+        </nav>
+        <h1 class="page-hero__title">Онлайн-калькулятор электромонтажа и строительства</h1>
+        <p class="page-hero__desc">
+          Настройте параметры вашего объекта — калькулятор мгновенно сформирует предварительную смету с разбивкой по работам и материалам.
+        </p>
+      </div>
+    </section>
+
+    <!-- Калькулятор сметы -->
+    <section class="section">
+      <div class="container">
+        <div class="calc">
+          <!-- Левая колонка: Параметры расчёта -->
+          <form class="calc__form-panel" id="calc-parameters">
+            <h2 class="calc__panel-title">1. Выберите направление и параметры</h2>
+
+            <!-- Переключатель режима: Электромонтаж / Строительство / Комплекс -->
+            <div class="calc__mode-group" role="group" aria-label="Тип работ">
+              <button class="calc__mode-btn calc__mode-btn--active" type="button" data-calc-mode="electro" aria-pressed="true">
+                Электромонтаж
+              </button>
+              <button class="calc__mode-btn" type="button" data-calc-mode="build" aria-pressed="false">
+                Строительство
+              </button>
+              <button class="calc__mode-btn" type="button" data-calc-mode="complex" aria-pressed="false">
+                Строительство + Электрика
+              </button>
+            </div>
+
+            <!-- Тип объекта -->
+            <div class="form-field">
+              <label class="form-field__label" for="calc-object-type">Тип объекта</label>
+              <select class="form-field__select" id="calc-object-type">
+                <option value="1.0">Квартира / таунхаус ×1,0</option>
+                <option value="1.15" selected>Дом / коттедж ×1,15</option>
+                <option value="1.25">Офис / магазин ×1,25</option>
+                <option value="1.35">Цех / склад ×1,35</option>
+              </select>
+            </div>
+
+            <!-- Площадь объекта -->
+            <div class="form-field">
+              <label class="form-field__label" for="calc-area">
+                Площадь объекта: <strong id="calc-area-val">140</strong> м²
+              </label>
+              <input class="calc__range" id="calc-area" type="range" min="30" max="1500" step="10" value="140">
+            </div>
+
+            <!-- Блок настроек электромонтажа -->
+            <div class="calc__subpanel" id="calc-electro-fields">
+              <h3 class="calc__subpanel-title">Параметры электромонтажа</h3>
+              <div class="calc__two-col">
+                <div class="form-field">
+                  <label class="form-field__label" for="calc-points">Количество электроточек (розетки/выкл.)</label>
+                  <input class="form-field__input" id="calc-points" type="number" min="10" max="1000" value="65" aria-describedby="calc-points-error" required>
+                  <p class="form-field__error" id="calc-points-error" hidden>Введите целое число от 10 до 1&nbsp;000.</p>
+                </div>
+                <div class="form-field">
+                  <label class="form-field__label" for="calc-shield">Тип электрощита</label>
+                  <select class="form-field__select" id="calc-shield">
+                    <option value="18000">ЩР до 36 мод. · 18&nbsp;000 ₽</option>
+                    <option value="34000" selected>ЩР 54–72 мод. · 34&nbsp;000 ₽</option>
+                    <option value="68000">ВРУ/ГРЩ с АВР · 68&nbsp;000 ₽</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Блок настроек строительства -->
+            <div class="calc__subpanel calc__subpanel--hidden" id="calc-build-fields">
+              <h3 class="calc__subpanel-title">Параметры строительства</h3>
+              <div class="calc__two-col">
+                <div class="form-field">
+                  <label class="form-field__label" for="calc-foundation">Тип фундамента</label>
+                  <select class="form-field__select" id="calc-foundation">
+                    <option value="0">Не требуется</option>
+                    <option value="5800">Ленточный · 5&nbsp;800 ₽/м²</option>
+                    <option value="7400" selected>Плита ЖБ · 7&nbsp;400 ₽/м²</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label class="form-field__label" for="calc-walls">Конструктив стен и коробки</label>
+                  <select class="form-field__select" id="calc-walls">
+                    <option value="22000">Газобетон · 22&nbsp;000 ₽/м²</option>
+                    <option value="28500" selected>Кирпич/керамика · 28&nbsp;500 ₽/м²</option>
+                    <option value="24000">Металлокаркас · 24&nbsp;000 ₽/м²</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Дополнительные опции -->
+            <div class="calc__options">
+              <label class="calc__checkbox">
+                <input type="checkbox" id="calc-materials" checked>
+                <span>Включить поставку сертифицированных материалов ГОСТ от компании «СЕТИ»</span>
+              </label>
+              <label class="calc__checkbox">
+                <input type="checkbox" id="calc-grounding" checked>
+                <span>Монтаж глубинного контура заземления и молниезащиты (+18 000 ₽)</span>
+              </label>
+              <label class="calc__checkbox">
+                <input type="checkbox" id="calc-project">
+                <span>Разработка инженерного проекта ЭОМ / КЖ (+15 000 ₽)</span>
+              </label>
+            </div>
+          </form>
+
+          <!-- Правая колонка: Итоговая ведомость сметы -->
+          <aside class="calc__summary-panel">
+            <div class="calc__summary-header">
+              <span class="calc__summary-badge">Предварительная смета «СЕТИ»</span>
+              <h2 class="calc__summary-title" id="calc-total-price" aria-live="polite">0 ₽</h2>
+              <p class="calc__summary-note">Фиксируется в официальном договоре после замера</p>
+            </div>
+
+            <ul class="calc__breakdown" id="calc-breakdown-list">
+              <!-- Заполняется скриптом js/calculator.js -->
+            </ul>
+
+            <div class="calc__summary-actions">
+              <button class="button button--white button--full" id="calc-send-btn" type="button">
+                Открыть заявку по смете
+              </button>
+              <button class="button button--outline-white button--full" id="calc-reset-btn" type="button">
+                Сбросить параметры к стандартным
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  
+  </main>
+
+  <!-- Подвал сайта -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col">
+          <a class="logo" href="index.html">
+            <span class="logo__box">С</span>
+            <span class="logo__text-group">
+              <span class="logo__title">СЕТИ</span>
+              <span class="logo__subtitle">Электромонтаж и строительство</span>
+            </span>
+          </a>
+          <p class="footer__desc">
+            Проектирование, промышленный и частный электромонтаж, строительство зданий и инженерных сооружений под ключ по стандартам ПУЭ и ГОСТ.
+          </p>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Разделы сайта</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="index.html">О компании «СЕТИ»</a></li>
+            <li><a class="footer__link" href="services.html">Каталог услуг</a></li>
+            <li><a class="footer__link" href="portfolio.html">Примеры работ</a></li>
+            <li><a class="footer__link" href="calculator.html">Калькулятор услуг</a></li>
+            <li><a class="footer__link" href="guarantees.html">Гарантии и допуски</a></li>
+            <li><a class="footer__link" href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Направления</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="services.html">Сборка щитов ВРУ и ГРЩ</a></li>
+            <li><a class="footer__link" href="services.html">Электромонтаж в коттеджах</a></li>
+            <li><a class="footer__link" href="services.html">Монолитное строительство</a></li>
+            <li><a class="footer__link" href="services.html">Малоэтажные дома под ключ</a></li>
+            <li><a class="footer__link" href="services.html">Промышленные кабельные трассы</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Контактный центр</h3>
+          <p class="footer__contact-item"><strong>Тел.:</strong> <a href="tel:+78005553590">8 (800) 555-35-90</a></p>
+          <p class="footer__contact-item"><strong>Почта:</strong> <a href="mailto:info@seti-eng.ru">info@seti-eng.ru</a></p>
+          <p class="footer__contact-item"><strong>Офис:</strong> г. Владимир, ул. Производственная, д. 14, корп. 2</p>
+          <p class="footer__contact-item"><strong>Режим:</strong> Пн–Сб с 08:00 до 20:00</p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 ООО «СЕТИ». Все права защищены.</span>
+        <span>Лицензия СРО № С-194-33-0842 • Работаем по ГОСТ и ПУЭ-7</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Окно заявки -->
+  <dialog class="modal" id="request-modal" aria-labelledby="modal-title" aria-describedby="modal-note">
+    <div class="modal__dialog">
+      <div class="modal__header">
+        <h2 class="modal__title" id="modal-title">Заявка инженеру «СЕТИ»</h2>
+        <button class="modal__close" id="modal-close" type="button" aria-label="Закрыть">×</button>
+      </div>
+      <p class="modal__note" id="modal-note">
+        Демо-форма: данные не отправляются. Для заявки звоните <a href="tel:+78005553590">8 (800) 555-35-90</a>.
+      </p>
+      <form class="modal__form" id="modal-request-form" method="dialog" data-demo-request>
+        <div class="form-field">
+          <label class="form-field__label" for="modal-topic">Тема обращения</label>
+          <input class="form-field__input" id="modal-topic" name="topic" type="text" value="Консультация и расчёт сметы">
+        </div>
+        <div class="form-field">
+          <label class="form-field__label" for="modal-name">Ваше имя</label>
+          <input class="form-field__input" id="modal-name" name="name" type="text" autocomplete="name" placeholder="Например: Александр" data-request-name required autofocus>
+        </div>
+        <div class="form-field">
+          <label class="form-field__label" for="modal-phone">Телефон для связи</label>
+          <input class="form-field__input" id="modal-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (900) 000-00-00" required>
+        </div>
+        <button class="button button--primary button--full" type="submit">
+          Проверить заполнение
+        </button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Всплывающее уведомление -->
+  <div class="toast" id="seti-toast" role="status" aria-live="polite"></div>
+
+  <script src="js/common.js"></script>
+  <script src="js/calculator.js"></script>
+</body>
+</html>

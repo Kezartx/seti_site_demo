@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Гарантии и допуски — Компания «СЕТИ»</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/guarantees.css">
+</head>
+<body class="page">
+  <!-- Шапка сайта и навигация -->
+  <header class="header">
+    <div class="container header__inner">
+      <!-- Логотип компании «СЕТИ» -->
+      <a class="logo" href="index.html" aria-label="Компания СЕТИ — На главную">
+        <span class="logo__box">С</span>
+        <span class="logo__text-group">
+          <span class="logo__title">СЕТИ</span>
+          <span class="logo__subtitle">Электромонтаж и строительство</span>
+        </span>
+      </a>
+
+      <button class="header__burger" id="header-burger" type="button" aria-controls="header-nav" aria-expanded="false">
+        Меню <span aria-hidden="true">☰</span>
+      </button>
+
+      <nav class="header__nav" id="header-nav" aria-label="Основная навигация">
+        <ul class="header__menu">
+          <li class="header__item">
+            <a class="header__link" href="index.html">Главная</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="services.html">Услуги</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="portfolio.html">Примеры работ</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="calculator.html">Калькулятор</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link header__link--active" href="guarantees.html" aria-current="page">Гарантии</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="contacts.html">Контакты</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a class="header__phone" href="tel:+78005553590">8 (800) 555-35-90</a>
+        <button class="button button--primary button--sm" type="button" data-open-modal="Вызов инженера на замер">
+          Заказать расчёт
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- Заголовок и описание страницы -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="page-hero__breadcrumbs" aria-label="Путь к странице">
+          <a href="index.html">Главная</a> / <span aria-current="page">Гарантии и контроль качества</span>
+        </nav>
+        <h1 class="page-hero__title">Официальные гарантии компании «СЕТИ»</h1>
+        <p class="page-hero__desc">
+          Несём полную юридическую и финансовую ответственность по договору подряда: до 10 лет на строительные конструкции и 5 лет на все электромонтажные работы.
+        </p>
+      </div>
+    </section>
+
+    <!-- Карточки гарантийных обязательств -->
+    <section class="section">
+      <div class="container">
+        <div class="warranty-cards">
+          <article class="warranty-cards__item">
+            <span class="warranty-cards__years">10 лет</span>
+            <h2 class="warranty-cards__title">Гарантия на конструктив и фундамент</h2>
+            <p class="warranty-cards__text">
+              Распространяется на монолитные железобетонные фундаменты, несущие стены, колонны, перекрытия и стропильные системы зданий, возведённых по нашему проекту КЖ.
+            </p>
+          </article>
+
+          <article class="warranty-cards__item">
+            <span class="warranty-cards__years">5 лет</span>
+            <h2 class="warranty-cards__title">Гарантия на электромонтаж и щиты</h2>
+            <p class="warranty-cards__text">
+              Распространяется на кабельные линии, соединения в распределительных коробках, сборку щитов ВРУ/ГРЩ/ЩР, заземление и бесперебойную работу автоматики.
+            </p>
+          </article>
+
+          <article class="warranty-cards__item">
+            <span class="warranty-cards__years">24 часа</span>
+            <h2 class="warranty-cards__title">Регламент выезда сервисной бригады</h2>
+            <p class="warranty-cards__text">
+              При наступлении гарантийного случая дежурный инженер «СЕТИ» выезжает на объект в течение 24 часов и устраняет неисправность за наш счёт.
+            </p>
+          </article>
+        </div>
+
+        <!-- Форма проверки срока гарантии -->
+        <div class="cert-checker">
+          <div class="cert-checker__info">
+            <span class="section__badge">Демонстрационный реестр</span>
+            <h2 class="cert-checker__title">Проверка статуса гарантийного талона «СЕТИ»</h2>
+            <p class="cert-checker__desc">
+              Здесь можно проверить только демонстрационные номера. Попробуйте <strong>СЕТИ-2025-104</strong> или нажмите «Другой демо-номер». Статус своего договора уточняйте у компании.
+            </p>
+          </div>
+          <form class="cert-checker__form" id="warranty-check-form">
+            <div class="cert-checker__row">
+              <input class="form-field__input" id="warranty-code-input" type="text" aria-label="Номер договора или сертификата" placeholder="Например: СЕТИ-2025-104" value="СЕТИ-2025-104">
+              <button class="button button--primary" type="submit">Проверить талон</button>
+              <button class="button button--outline" id="warranty-demo-btn" type="button">Другой демо-номер</button>
+            </div>
+            <div class="cert-checker__result" id="warranty-check-result" role="status">
+              Договор <strong>СЕТИ-2025-104</strong> активен • Объект: Коттедж 260 м² (ЭОМ + КЖ) • Гарантия действует до: <strong>14.10.2035</strong>.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Частые вопросы о гарантии -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__badge">Вопросы и ответы</span>
+          <h2 class="section__title">Частые вопросы о гарантиях и приёмке работ</h2>
+        </div>
+
+        <div class="faq" id="faq-accordion">
+          <div class="faq__item faq__item--open">
+            <button class="faq__question" type="button" data-faq-btn="true" aria-expanded="true" aria-controls="faq-documents">
+              <span>Какие документы заказчик получает после завершения работ?</span>
+              <span class="faq__icon" aria-hidden="true">−</span>
+            </button>
+            <div class="faq__answer" id="faq-documents">
+              По завершении каждого объекта мы передаём полный пакет исполнительной документации: акты приёмки КС-2/КС-3, акты освидетельствования скрытых работ, однолинейные и монтажные схемы, паспорта на бетон и кабель, протоколы испытаний электролаборатории и именной гарантийный сертификат.
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__question" type="button" data-faq-btn="true" aria-expanded="false" aria-controls="faq-materials">
+              <span>Сохраняется ли гарантия, если материалы закупает сам заказчик?</span>
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__answer" id="faq-materials">
+              Да, гарантия 5 лет на сам монтаж полностью сохраняется при условии, что предоставленные материалы имеют сертификаты соответствия ГОСТ (например, кабель с полным сечением жилы). Если материалы поставляет компания «СЕТИ», мы несём двойную гарантию: и на работы, и на оборудование.
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__question" type="button" data-faq-btn="true" aria-expanded="false" aria-controls="faq-inspections">
+              <span>Как фиксируются скрытые работы (проводка в стяжке, армирование плиты)?</span>
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__answer" id="faq-inspections">
+              Перед бетонированием или закрытием штроб инженер технадзора производит фотофиксацию с привязкой к высотным отметкам и составляет Акт освидетельствования скрытых работ. Заказчик получает архив фотографий всех трасс и узлов армирования.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+  </main>
+
+  <!-- Подвал сайта -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col">
+          <a class="logo" href="index.html">
+            <span class="logo__box">С</span>
+            <span class="logo__text-group">
+              <span class="logo__title">СЕТИ</span>
+              <span class="logo__subtitle">Электромонтаж и строительство</span>
+            </span>
+          </a>
+          <p class="footer__desc">
+            Проектирование, промышленный и частный электромонтаж, строительство зданий и инженерных сооружений под ключ по стандартам ПУЭ и ГОСТ.
+          </p>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Разделы сайта</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="index.html">О компании «СЕТИ»</a></li>
+            <li><a class="footer__link" href="services.html">Каталог услуг</a></li>
+            <li><a class="footer__link" href="portfolio.html">Примеры работ</a></li>
+            <li><a class="footer__link" href="calculator.html">Калькулятор услуг</a></li>
+            <li><a class="footer__link" href="guarantees.html">Гарантии и допуски</a></li>
+            <li><a class="footer__link" href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Направления</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="services.html">Сборка щитов ВРУ и ГРЩ</a></li>
+            <li><a class="footer__link" href="services.html">Электромонтаж в коттеджах</a></li>
+            <li><a class="footer__link" href="services.html">Монолитное строительство</a></li>
+            <li><a class="footer__link" href="services.html">Малоэтажные дома под ключ</a></li>
+            <li><a class="footer__link" href="services.html">Промышленные кабельные трассы</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Контактный центр</h3>
+          <p class="footer__contact-item"><strong>Тел.:</strong> <a href="tel:+78005553590">8 (800) 555-35-90</a></p>
+          <p class="footer__contact-item"><strong>Почта:</strong> <a href="mailto:info@seti-eng.ru">info@seti-eng.ru</a></p>
+          <p class="footer__contact-item"><strong>Офис:</strong> г. Владимир, ул. Производственная, д. 14, корп. 2</p>
+          <p class="footer__contact-item"><strong>Режим:</strong> Пн–Сб с 08:00 до 20:00</p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 ООО «СЕТИ». Все права защищены.</span>
+        <span>Лицензия СРО № С-194-33-0842 • Работаем по ГОСТ и ПУЭ-7</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Окно заявки -->
+  <dialog class="modal" id="request-modal" aria-labelledby="modal-title" aria-describedby="modal-note">
+    <div class="modal__dialog">
+      <div class="modal__header">
+        <h2 class="modal__title" id="modal-title">Заявка инженеру «СЕТИ»</h2>
+        <button class="modal__close" id="modal-close" type="button" aria-label="Закрыть">×</button>
+      </div>
+      <p class="modal__note" id="modal-note">
+        Демо-форма: данные не отправляются. Для заявки звоните <a href="tel:+78005553590">8 (800) 555-35-90</a>.
+      </p>
+      <form class="modal__form" id="modal-request-form" method="dialog" data-demo-request>
+        <div class="form-field">
+          <label class="form-field__label" for="modal-topic">Тема обращения</label>
+          <input class="form-field__input" id="modal-topic" name="topic" type="text" value="Консультация и расчёт сметы">
+        </div>
+        <div class="form-field">
+          <label class="form-field__label" for="modal-name">Ваше имя</label>
+          <input class="form-field__input" id="modal-name" name="name" type="text" autocomplete="name" placeholder="Например: Александр" data-request-name required autofocus>
+        </div>
+        <div class="form-field">
+          <label class="form-field__label" for="modal-phone">Телефон для связи</label>
+          <input class="form-field__input" id="modal-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (900) 000-00-00" required>
+        </div>
+        <button class="button button--primary button--full" type="submit">
+          Проверить заполнение
+        </button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Всплывающее уведомление -->
+  <div class="toast" id="seti-toast" role="status" aria-live="polite"></div>
+
+  <script src="js/common.js"></script>
+  <script src="js/guarantees.js"></script>
+</body>
+</html>

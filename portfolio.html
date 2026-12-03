@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Примеры работ — Компания «СЕТИ»</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/portfolio.css">
+</head>
+<body class="page">
+  <!-- Шапка сайта и навигация -->
+  <header class="header">
+    <div class="container header__inner">
+      <!-- Логотип компании «СЕТИ» -->
+      <a class="logo" href="index.html" aria-label="Компания СЕТИ — На главную">
+        <span class="logo__box">С</span>
+        <span class="logo__text-group">
+          <span class="logo__title">СЕТИ</span>
+          <span class="logo__subtitle">Электромонтаж и строительство</span>
+        </span>
+      </a>
+
+      <button class="header__burger" id="header-burger" type="button" aria-controls="header-nav" aria-expanded="false">
+        Меню <span aria-hidden="true">☰</span>
+      </button>
+
+      <nav class="header__nav" id="header-nav" aria-label="Основная навигация">
+        <ul class="header__menu">
+          <li class="header__item">
+            <a class="header__link" href="index.html">Главная</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="services.html">Услуги</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link header__link--active" href="portfolio.html" aria-current="page">Примеры работ</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="calculator.html">Калькулятор</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="guarantees.html">Гарантии</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="contacts.html">Контакты</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a class="header__phone" href="tel:+78005553590">8 (800) 555-35-90</a>
+        <button class="button button--primary button--sm" type="button" data-open-modal="Вызов инженера на замер">
+          Заказать расчёт
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- Заголовок и описание страницы -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="page-hero__breadcrumbs" aria-label="Путь к странице">
+          <a href="index.html">Главная</a> / <span aria-current="page">Примеры работ</span>
+        </nav>
+        <h1 class="page-hero__title">Выполненные объекты компании «СЕТИ»</h1>
+        <p class="page-hero__desc">
+          Реальные проекты по монтажу силовых электросетей, сборке щитовых ВРУ/ГРЩ и строительству жилых и коммерческих зданий.
+        </p>
+      </div>
+    </section>
+
+    <!-- Примеры работ и паспорта объектов -->
+    <section class="section">
+      <div class="container">
+        <div class="portfolio__filters" role="group" aria-label="Фильтр портфолио">
+          <button class="portfolio__filter-btn portfolio__filter-btn--active" type="button" data-portfolio-filter="all" aria-pressed="true">
+            Все объекты (6)
+          </button>
+          <button class="portfolio__filter-btn" type="button" data-portfolio-filter="electro" aria-pressed="false">
+            Электромонтаж (3)
+          </button>
+          <button class="portfolio__filter-btn" type="button" data-portfolio-filter="build" aria-pressed="false">
+            Строительство и комплекс (3)
+          </button>
+        </div>
+
+        <div class="portfolio__grid" id="portfolio-grid">
+          <!-- Объект 1 -->
+          <article class="project-card" data-pcat="electro">
+            <div class="project-card__img-wrap">
+              <img class="project-card__img" src="images/project-grsh.jpg" alt="Распределительные шкафы с медными шинами">
+              <span class="project-card__badge">Электромонтаж</span>
+            </div>
+            <div class="project-card__body">
+              <h2 class="project-card__title">Сборка и монтаж ГРЩ 1250 А в логистическом комплексе</h2>
+              <p class="project-card__summary">
+                Проектирование, сборка на медных шинах и пусконаладка главного распределительного щита с секционированием и АВР.
+              </p>
+              <ul class="project-card__specs">
+                <li><strong>Площадь:</strong> 4 800 м²</li>
+                <li><strong>Мощность:</strong> 630 кВт</li>
+                <li><strong>Срок работ:</strong> 24 дня</li>
+              </ul>
+              <button class="button button--outline button--full" type="button" data-project-detail="p1" aria-controls="project-passport">
+                Технический паспорт объекта
+              </button>
+            </div>
+          </article>
+
+          <!-- Объект 2 -->
+          <article class="project-card" data-pcat="build">
+            <div class="project-card__img-wrap">
+              <img class="project-card__img" src="images/project-office.jpg" alt="Каркас административного здания на этапе строительства">
+              <span class="project-card__badge">Строительство + ЭОМ</span>
+            </div>
+            <div class="project-card__body">
+              <h2 class="project-card__title">Возведение административно-офисного здания (монолит + фасад)</h2>
+              <p class="project-card__summary">
+                Устройство монолитного железобетонного каркаса, монтаж структурного остекления и полный комплекс внутренних электросетей.
+              </p>
+              <ul class="project-card__specs">
+                <li><strong>Площадь:</strong> 3 200 м²</li>
+                <li><strong>Этажность:</strong> 5 этажей</li>
+                <li><strong>Срок работ:</strong> 8 месяцев</li>
+              </ul>
+              <button class="button button--outline button--full" type="button" data-project-detail="p2" aria-controls="project-passport">
+                Технический паспорт объекта
+              </button>
+            </div>
+          </article>
+
+          <!-- Объект 3 -->
+          <article class="project-card" data-pcat="build">
+            <div class="project-card__img-wrap">
+              <img class="project-card__img" src="images/project-cottage.jpg" alt="Строительство двухэтажного коттеджа с архитектурной подсветкой">
+              <span class="project-card__badge">Дом под ключ</span>
+            </div>
+            <div class="project-card__body">
+              <h2 class="project-card__title">Коттедж 260 м²: строительство, электрика и фасадный свет</h2>
+              <p class="project-card__summary">
+                Монолитная плита, стены из керамического блока с облицовкой камнем, скрытая разводка кабеля и ландшафтное освещение.
+              </p>
+              <ul class="project-card__specs">
+                <li><strong>Площадь:</strong> 260 м²</li>
+                <li><strong>Точек электрики:</strong> 185 шт.</li>
+                <li><strong>Срок работ:</strong> 5 месяцев</li>
+              </ul>
+              <button class="button button--outline button--full" type="button" data-project-detail="p3" aria-controls="project-passport">
+                Технический паспорт объекта
+              </button>
+            </div>
+          </article>
+
+          <!-- Объект 4 -->
+          <article class="project-card" data-pcat="electro">
+            <div class="project-card__img-wrap">
+              <img class="project-card__img" src="images/project-plant.jpg" alt="Силовые кабельные линии и ВРУ производственного цеха">
+              <span class="project-card__badge">Электромонтаж</span>
+            </div>
+            <div class="project-card__body">
+              <h2 class="project-card__title">Реконструкция электросетей машиностроительного цеха</h2>
+              <p class="project-card__summary">
+                Монтаж 1 400 п.м. металлических кабельных лотков, установка 6 силовых шкафов ШРС и промышленного светодиодного освещения.
+              </p>
+              <ul class="project-card__specs">
+                <li><strong>Площадь:</strong> 2 900 м²</li>
+                <li><strong>Мощность:</strong> 450 кВт</li>
+                <li><strong>Срок работ:</strong> 30 дней</li>
+              </ul>
+              <button class="button button--outline button--full" type="button" data-project-detail="p4" aria-controls="project-passport">
+                Технический паспорт объекта
+              </button>
+            </div>
+          </article>
+
+          <!-- Объект 5 -->
+          <article class="project-card" data-pcat="electro">
+            <div class="project-card__img-wrap">
+              <img class="project-card__img" src="images/project-avr.jpg" alt="Щит автоматики и бесперебойного питания загородной резиденции">
+              <span class="project-card__badge">Электромонтаж</span>
+            </div>
+            <div class="project-card__body">
+              <h2 class="project-card__title">Инженерная электрика и АВР с генератором для резиденции</h2>
+              <p class="project-card__summary">
+                Трёхфазный ввод 30 кВт, стабилизация по каждой фазе, автоматический запуск дизель-генератора и неотключаемые линии.
+              </p>
+              <ul class="project-card__specs">
+                <li><strong>Площадь:</strong> 410 м²</li>
+                <li><strong>Групп в щите:</strong> 64 линии</li>
+                <li><strong>Срок работ:</strong> 18 дней</li>
+              </ul>
+              <button class="button button--outline button--full" type="button" data-project-detail="p5" aria-controls="project-passport">
+                Технический паспорт объекта
+              </button>
+            </div>
+          </article>
+
+          <!-- Объект 6 -->
+          <article class="project-card" data-pcat="build">
+            <div class="project-card__img-wrap">
+              <img class="project-card__img" src="images/project-warehouse.jpg" alt="Строительство производственно-складского терминала">
+              <span class="project-card__badge">Строительство</span>
+            </div>
+            <div class="project-card__body">
+              <h2 class="project-card__title">Строительство складского комплекса с бетонными полами топпинг</h2>
+              <p class="project-card__summary">
+                Устройство столбчатых фундаментов, монтаж металлоконструкций, сэндвич-панелей, докшеллеров и наружного контура освещения.
+              </p>
+              <ul class="project-card__specs">
+                <li><strong>Площадь:</strong> 1 850 м²</li>
+                <li><strong>Высота потолка:</strong> 9,5 м</li>
+                <li><strong>Срок работ:</strong> 4,5 месяца</li>
+              </ul>
+              <button class="button button--outline button--full" type="button" data-project-detail="p6" aria-controls="project-passport">
+                Технический паспорт объекта
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Интерактивная карточка выбранного паспорта объекта -->
+        <div class="project-passport" id="project-passport">
+          <div class="project-passport__header">
+            <span class="project-passport__label">Выбранный объект из портфолио</span>
+            <h2 class="project-passport__title" id="passport-title" tabindex="-1">Сборка и монтаж ГРЩ 1250 А в логистическом комплексе</h2>
+          </div>
+          <p class="project-passport__text" id="passport-desc">
+            Выполнена разработка рабочей документации ЭОМ, сборка секционированного ГРЩ 1250 А с АВР на базе промышленных воздушных автоматов, прокладка кабельных трасс в лотках и приёмо-сдаточные испытания электролабораторией.
+          </p>
+          <div class="project-passport__footer">
+            <span class="project-passport__meta" id="passport-meta">Сдан по акту КС-2/КС-3 • Гарантия 5 лет</span>
+            <button class="button button--primary button--sm" type="button" data-open-modal="Расчёт аналогичного объекта">
+              Хочу рассчитать похожий объект
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+  </main>
+
+  <!-- Подвал сайта -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col">
+          <a class="logo" href="index.html">
+            <span class="logo__box">С</span>
+            <span class="logo__text-group">
+              <span class="logo__title">СЕТИ</span>
+              <span class="logo__subtitle">Электромонтаж и строительство</span>
+            </span>
+          </a>
+          <p class="footer__desc">
+            Проектирование, промышленный и частный электромонтаж, строительство зданий и инженерных сооружений под ключ по стандартам ПУЭ и ГОСТ.
+          </p>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Разделы сайта</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="index.html">О компании «СЕТИ»</a></li>
+            <li><a class="footer__link" href="services.html">Каталог услуг</a></li>
+            <li><a class="footer__link" href="portfolio.html">Примеры работ</a></li>
+            <li><a class="footer__link" href="calculator.html">Калькулятор услуг</a></li>
+            <li><a class="footer__link" href="guarantees.html">Гарантии и допуски</a></li>
+            <li><a class="footer__link" href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Направления</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="services.html">Сборка щитов ВРУ и ГРЩ</a></li>
+            <li><a class="footer__link" href="services.html">Электромонтаж в коттеджах</a></li>
+            <li><a class="footer__link" href="services.html">Монолитное строительство</a></li>
+            <li><a class="footer__link" href="services.html">Малоэтажные дома под ключ</a></li>
+            <li><a class="footer__link" href="services.html">Промышленные кабельные трассы</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Контактный центр</h3>
+          <p class="footer__contact-item"><strong>Тел.:</strong> <a href="tel:+78005553590">8 (800) 555-35-90</a></p>
+          <p class="footer__contact-item"><strong>Почта:</strong> <a href="mailto:info@seti-eng.ru">info@seti-eng.ru</a></p>
+          <p class="footer__contact-item"><strong>Офис:</strong> г. Владимир, ул. Производственная, д. 14, корп. 2</p>
+          <p class="footer__contact-item"><strong>Режим:</strong> Пн–Сб с 08:00 до 20:00</p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 ООО «СЕТИ». Все права защищены.</span>
+        <span>Лицензия СРО № С-194-33-0842 • Работаем по ГОСТ и ПУЭ-7</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Окно заявки -->
+  <dialog class="modal" id="request-modal" aria-labelledby="modal-title" aria-describedby="modal-note">
+    <div class="modal__dialog">
+      <div class="modal__header">
+        <h2 class="modal__title" id="modal-title">Заявка инженеру «СЕТИ»</h2>
+        <button class="modal__close" id="modal-close" type="button" aria-label="Закрыть">×</button>
+      </div>
+      <p class="modal__note" id="modal-note">
+        Демо-форма: данные не отправляются. Для заявки звоните <a href="tel:+78005553590">8 (800) 555-35-90</a>.
+      </p>
+      <form class="modal__form" id="modal-request-form" method="dialog" data-demo-request>
+        <div class="form-field">
+          <label class="form-field__label" for="modal-topic">Тема обращения</label>
+          <input class="form-field__input" id="modal-topic" name="topic" type="text" value="Консультация и расчёт сметы">
+        </div>
+        <div class="form-field">
+          <label class="form-field__label" for="modal-name">Ваше имя</label>
+          <input class="form-field__input" id="modal-name" name="name" type="text" autocomplete="name" placeholder="Например: Александр" data-request-name required autofocus>
+        </div>
+        <div class="form-field">
+          <label class="form-field__label" for="modal-phone">Телефон для связи</label>
+          <input class="form-field__input" id="modal-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (900) 000-00-00" required>
+        </div>
+        <button class="button button--primary button--full" type="submit">
+          Проверить заполнение
+        </button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Всплывающее уведомление -->
+  <div class="toast" id="seti-toast" role="status" aria-live="polite"></div>
+
+  <script src="js/common.js"></script>
+  <script src="js/portfolio.js"></script>
+</body>
+</html>

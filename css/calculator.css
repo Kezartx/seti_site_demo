@@ -1,0 +1,193 @@
+/* ==========================================================================
+   ФАЙЛ: css/calculator.css
+   НАЗНАЧЕНИЕ: Стили калькулятора сметы
+   ========================================================================== */
+
+.calc {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.calc__form-panel {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-primary-dark);
+  border-radius: var(--radius-md);
+  padding: var(--panel-padding);
+  box-shadow: none;
+}
+
+.calc__panel-title {
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 18px;
+  color: var(--color-primary);
+}
+
+.calc__mode-group {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.calc__mode-btn {
+  padding: 12px 14px;
+  background-color: var(--color-bg-alt);
+  border: 1px solid var(--color-primary-dark);
+  border-radius: var(--radius-base);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-text);
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.calc__mode-btn--active {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border-color: var(--color-primary);
+}
+
+.calc__range {
+  width: 100%;
+  accent-color: var(--color-primary);
+  cursor: pointer;
+}
+
+.calc__subpanel {
+  background-color: var(--color-bg-alt);
+  border: 1px solid var(--color-primary-dark);
+  border-radius: var(--radius-base);
+  padding: min(18px, var(--panel-padding));
+  margin-bottom: 18px;
+}
+
+.calc__subpanel--hidden {
+  display: none;
+}
+
+.calc__subpanel-title {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--color-primary);
+  margin-bottom: 12px;
+}
+
+.calc__two-col {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 14px;
+}
+
+.calc__two-col .form-field {
+  margin-bottom: 0;
+}
+
+.calc__two-col .form-field__label {
+  flex-grow: 1;
+}
+
+.calc__options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 8px;
+}
+
+.calc__checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.calc__checkbox input {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  accent-color: var(--color-primary);
+}
+
+/* Правая панель сметы */
+.calc__summary-panel {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border: 1px solid var(--color-primary-dark);
+  border-radius: var(--radius-md);
+  padding: var(--panel-padding);
+  position: sticky;
+  top: var(--header-offset);
+}
+
+.calc__summary-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  background-color: rgba(255, 255, 255, 0.16);
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 10px;
+}
+
+.calc__summary-title {
+  font-size: clamp(26px, 4vw, 34px);
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 6px;
+}
+
+.calc__summary-note {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.82);
+  margin-bottom: 20px;
+}
+
+.calc__breakdown {
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+  padding: 16px 0;
+  margin-bottom: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.calc__breakdown-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.calc__breakdown-item strong {
+  white-space: nowrap;
+  text-align: right;
+}
+
+.calc__summary-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+@media (max-width: 960px) {
+  .calc {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .calc__summary-panel {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .calc__mode-group {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

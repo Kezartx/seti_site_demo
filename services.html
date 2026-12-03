@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Услуги — Компания «СЕТИ»</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/services.css">
+</head>
+<body class="page">
+  <!-- Шапка сайта и навигация -->
+  <header class="header">
+    <div class="container header__inner">
+      <!-- Логотип компании «СЕТИ» -->
+      <a class="logo" href="index.html" aria-label="Компания СЕТИ — На главную">
+        <span class="logo__box">С</span>
+        <span class="logo__text-group">
+          <span class="logo__title">СЕТИ</span>
+          <span class="logo__subtitle">Электромонтаж и строительство</span>
+        </span>
+      </a>
+
+      <button class="header__burger" id="header-burger" type="button" aria-controls="header-nav" aria-expanded="false">
+        Меню <span aria-hidden="true">☰</span>
+      </button>
+
+      <nav class="header__nav" id="header-nav" aria-label="Основная навигация">
+        <ul class="header__menu">
+          <li class="header__item">
+            <a class="header__link" href="index.html">Главная</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link header__link--active" href="services.html" aria-current="page">Услуги</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="portfolio.html">Примеры работ</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="calculator.html">Калькулятор</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="guarantees.html">Гарантии</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="contacts.html">Контакты</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a class="header__phone" href="tel:+78005553590">8 (800) 555-35-90</a>
+        <button class="button button--primary button--sm" type="button" data-open-modal="Вызов инженера на замер">
+          Заказать расчёт
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- Заголовок и описание страницы -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="page-hero__breadcrumbs" aria-label="Путь к странице">
+          <a href="index.html">Главная</a> / <span aria-current="page">Услуги и прайс-лист</span>
+        </nav>
+        <h1 class="page-hero__title">Услуги электромонтажа и строительства</h1>
+        <p class="page-hero__desc">
+          Выбирайте нужное направление: от сборки распределительного щита и разводки электрики в доме до возведения монолитного фундамента и строительства здания под ключ.
+        </p>
+      </div>
+    </section>
+
+    <!-- Каталог услуг с фильтром и поиском -->
+    <section class="section">
+      <div class="container">
+        <div class="catalog__controls">
+          <div class="catalog__filters" role="group" aria-label="Фильтр категорий услуг">
+            <button class="catalog__filter-btn catalog__filter-btn--active" type="button" data-service-filter="all" aria-pressed="true">
+              Все услуги (8)
+            </button>
+            <button class="catalog__filter-btn" type="button" data-service-filter="electro" aria-pressed="false">
+              Электромонтаж (4)
+            </button>
+            <button class="catalog__filter-btn" type="button" data-service-filter="build" aria-pressed="false">
+              Строительство (4)
+            </button>
+          </div>
+
+          <div class="catalog__search">
+            <input class="form-field__input" id="service-search-input" type="search" aria-label="Поиск по услугам" placeholder="Поиск: щит, фундамент…">
+          </div>
+        </div>
+
+        <div class="catalog__grid" id="services-grid">
+          <!-- 1 -->
+          <article class="service-card" data-category="electro">
+            <span class="service-card__tag">Электромонтаж</span>
+            <h2 class="service-card__title">Электромонтаж в квартирах и коттеджах под ключ</h2>
+            <p class="service-card__desc">
+              Разработка монтажной схемы, штробление без пыли, прокладка кабеля ГОСТ ВВГнг-LS, монтаж подрозетников, сборка щита с УЗО и реле напряжения.
+            </p>
+            <div class="service-card__meta">
+              <span class="service-card__price">от 1 150 ₽ / м²</span>
+              <span class="service-card__term">Срок: от 5 дней</span>
+            </div>
+            <div class="service-card__actions">
+              <button class="button button--primary button--sm" type="button" data-open-modal="Заказ: Электромонтаж в доме/квартире">Заказать услугу</button>
+              <a class="button button--outline button--sm" href="calculator.html">В калькулятор</a>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="service-card" data-category="electro">
+            <span class="service-card__tag">Электромонтаж</span>
+            <h2 class="service-card__title">Сборка и монтаж силовых щитов ВРУ, ГРЩ, АВР</h2>
+            <p class="service-card__desc">
+              Проектирование однолинейных схем, сборка силовых и распределительных шкафов до 1600 А на медных шинах, маркировка цепей и подключение на объекте.
+            </p>
+            <div class="service-card__meta">
+              <span class="service-card__price">от 18 500 ₽ / щит</span>
+              <span class="service-card__term">Срок: от 3 дней</span>
+            </div>
+            <div class="service-card__actions">
+              <button class="button button--primary button--sm" type="button" data-open-modal="Заказ: Сборка щита ВРУ / ГРЩ">Заказать услугу</button>
+              <a class="button button--outline button--sm" href="calculator.html">В калькулятор</a>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="service-card" data-category="electro">
+            <span class="service-card__tag">Электромонтаж</span>
+            <h2 class="service-card__title">Промышленный электромонтаж и кабельные трассы</h2>
+            <p class="service-card__desc">
+              Монтаж перфорированных и проволочных лотков, прокладка бронированного кабеля, подключение станков, освещение цехов и складских комплексов.
+            </p>
+            <div class="service-card__meta">
+              <span class="service-card__price">от 890 ₽ / п.м.</span>
+              <span class="service-card__term">По графику ППР</span>
+            </div>
+            <div class="service-card__actions">
+              <button class="button button--primary button--sm" type="button" data-open-modal="Заказ: Промышленный электромонтаж">Заказать услугу</button>
+              <a class="button button--outline button--sm" href="calculator.html">В калькулятор</a>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="service-card" data-category="electro">
+            <span class="service-card__tag">Электромонтаж</span>
+            <h2 class="service-card__title">Контур заземления, молниезащита и электролаборатория</h2>
+            <p class="service-card__desc">
+              Монтаж глубинного модульно-штыревого заземления, активной и тросовой молниезащиты зданий, замеры петли «фаза-ноль» и выдача технического отчёта.
+            </p>
+            <div class="service-card__meta">
+              <span class="service-card__price">от 14 000 ₽ / компл.</span>
+              <span class="service-card__term">Срок: 1–2 дня</span>
+            </div>
+            <div class="service-card__actions">
+              <button class="button button--primary button--sm" type="button" data-open-modal="Заказ: Заземление и молниезащита">Заказать услугу</button>
+              <a class="button button--outline button--sm" href="calculator.html">В калькулятор</a>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="service-card" data-category="build">
+            <span class="service-card__tag service-card__tag--build">Строительство</span>
+            <h2 class="service-card__title">Устройство монолитных железобетонных фундаментов</h2>
+            <p class="service-card__desc">
+              Геодезическая разбивка, земляные работы, дренаж, вязка арматурного каркаса по проекту КЖ и заливка монолитной плиты или ленточного фундамента бетоном М350.
+            </p>
+            <div class="service-card__meta">
+              <span class="service-card__price">от 6 800 ₽ / м²</span>
+              <span class="service-card__term">Срок: от 12 дней</span>
+            </div>
+            <div class="service-card__actions">
+              <button class="button button--primary button--sm" type="button" data-open-modal="Заказ: Монолитный фундамент">Заказать услугу</button>
+              <a class="button button--outline button--sm" href="calculator.html">В калькулятор</a>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article class="service-card" data-category="build">
+            <span class="service-card__tag service-card__tag--build">Строительство</span>
+            <h2 class="service-card__title">Строительство загородных домов и коттеджей под ключ</h2>
+            <p class="service-card__desc">
+              Возведение домов из газобетона, тёплой керамики и кирпича с монолитными перекрытиями, кровлей, фасадным остеклением и полным вводом коммуникаций.
+            </p>
+            <div class="service-card__meta">
+              <span class="service-card__price">от 42 000 ₽ / м²</span>
+              <span class="service-card__term">Срок: от 3 месяцев</span>
+            </div>
+            <div class="service-card__actions">
+              <button class="button button--primary button--sm" type="button" data-open-modal="Заказ: Строительство дома под ключ">Заказать услугу</button>
+              <a class="button button--outline button--sm" href="calculator.html">В калькулятор</a>
+            </div>
+          </article>
+
+          <!-- 7 -->
+          <article class="service-card" data-category="build">
+            <span class="service-card__tag service-card__tag--build">Строительство</span>
+            <h2 class="service-card__title">Возведение коммерческих зданий и металлоконструкций</h2>
+            <p class="service-card__desc">
+              Строительство складов, производственных цехов, автосервисов и офисных зданий на основе металлокаркаса, монолитных колонн и сэндвич-панелей.
+            </p>
+            <div class="service-card__meta">
+              <span class="service-card__price">от 29 500 ₽ / м²</span>
+              <span class="service-card__term">По проекту ППР</span>
+            </div>
+            <div class="service-card__actions">
+              <button class="button button--primary button--sm" type="button" data-open-modal="Заказ: Коммерческое строительство">Заказать услугу</button>
+              <a class="button button--outline button--sm" href="calculator.html">В калькулятор</a>
+            </div>
+          </article>
+
+          <!-- 8 -->
+          <article class="service-card" data-category="build">
+            <span class="service-card__tag service-card__tag--build">Строительство</span>
+            <h2 class="service-card__title">Кровельные, фасадные работы и реконструкция зданий</h2>
+            <p class="service-card__desc">
+              Монтаж фальцевой, мягкой и мембранной ПВХ-кровли, утепление и облицовка фасадов, усиление несущих конструкций и перепланировка помещений.
+            </p>
+            <div class="service-card__meta">
+              <span class="service-card__price">от 2 400 ₽ / м²</span>
+              <span class="service-card__term">Гарантия 7 лет</span>
+            </div>
+            <div class="service-card__actions">
+              <button class="button button--primary button--sm" type="button" data-open-modal="Заказ: Кровля и фасад">Заказать услугу</button>
+              <a class="button button--outline button--sm" href="calculator.html">В калькулятор</a>
+            </div>
+          </article>
+        </div>
+        <p class="catalog__empty" id="services-empty" role="status"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Подвал сайта -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col">
+          <a class="logo" href="index.html">
+            <span class="logo__box">С</span>
+            <span class="logo__text-group">
+              <span class="logo__title">СЕТИ</span>
+              <span class="logo__subtitle">Электромонтаж и строительство</span>
+            </span>
+          </a>
+          <p class="footer__desc">
+            Проектирование, промышленный и частный электромонтаж, строительство зданий и инженерных сооружений под ключ по стандартам ПУЭ и ГОСТ.
+          </p>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Разделы сайта</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="index.html">О компании «СЕТИ»</a></li>
+            <li><a class="footer__link" href="services.html">Каталог услуг</a></li>
+            <li><a class="footer__link" href="portfolio.html">Примеры работ</a></li>
+            <li><a class="footer__link" href="calculator.html">Калькулятор услуг</a></li>
+            <li><a class="footer__link" href="guarantees.html">Гарантии и допуски</a></li>
+            <li><a class="footer__link" href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Направления</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="services.html">Сборка щитов ВРУ и ГРЩ</a></li>
+            <li><a class="footer__link" href="services.html">Электромонтаж в коттеджах</a></li>
+            <li><a class="footer__link" href="services.html">Монолитное строительство</a></li>
+            <li><a class="footer__link" href="services.html">Малоэтажные дома под ключ</a></li>
+            <li><a class="footer__link" href="services.html">Промышленные кабельные трассы</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Контактный центр</h3>
+          <p class="footer__contact-item"><strong>Тел.:</strong> <a href="tel:+78005553590">8 (800) 555-35-90</a></p>
+          <p class="footer__contact-item"><strong>Почта:</strong> <a href="mailto:info@seti-eng.ru">info@seti-eng.ru</a></p>
+          <p class="footer__contact-item"><strong>Офис:</strong> г. Владимир, ул. Производственная, д. 14, корп. 2</p>
+          <p class="footer__contact-item"><strong>Режим:</strong> Пн–Сб с 08:00 до 20:00</p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 ООО «СЕТИ». Все права защищены.</span>
+        <span>Лицензия СРО № С-194-33-0842 • Работаем по ГОСТ и ПУЭ-7</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Окно заявки -->
+  <dialog class="modal" id="request-modal" aria-labelledby="modal-title" aria-describedby="modal-note">
+    <div class="modal__dialog">
+      <div class="modal__header">
+        <h2 class="modal__title" id="modal-title">Заявка инженеру «СЕТИ»</h2>
+        <button class="modal__close" id="modal-close" type="button" aria-label="Закрыть">×</button>
+      </div>
+      <p class="modal__note" id="modal-note">
+        Демо-форма: данные не отправляются. Для заявки звоните <a href="tel:+78005553590">8 (800) 555-35-90</a>.
+      </p>
+      <form class="modal__form" id="modal-request-form" method="dialog" data-demo-request>
+        <div class="form-field">
+          <label class="form-field__label" for="modal-topic">Тема обращения</label>
+          <input class="form-field__input" id="modal-topic" name="topic" type="text" value="Консультация и расчёт сметы">
+        </div>
+        <div class="form-field">
+          <label class="form-field__label" for="modal-name">Ваше имя</label>
+          <input class="form-field__input" id="modal-name" name="name" type="text" autocomplete="name" placeholder="Например: Александр" data-request-name required autofocus>
+        </div>
+        <div class="form-field">
+          <label class="form-field__label" for="modal-phone">Телефон для связи</label>
+          <input class="form-field__input" id="modal-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (900) 000-00-00" required>
+        </div>
+        <button class="button button--primary button--full" type="submit">
+          Проверить заполнение
+        </button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Всплывающее уведомление -->
+  <div class="toast" id="seti-toast" role="status" aria-live="polite"></div>
+
+  <script src="js/common.js"></script>
+  <script src="js/services.js"></script>
+</body>
+</html>
