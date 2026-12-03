@@ -121,7 +121,7 @@
                 </div>
                 <div class="form-field">
                   <label class="form-field__label" for="calc-shield">Тип электрощита</label>
-                  <select class="form-field__select" id="calc-shield">
+                  <select class="form-field__select calc__price" id="calc-shield">
                     <option value="18000">ЩР до 36 мод. · 18&nbsp;000 ₽</option>
                     <option value="34000" selected>ЩР 54–72 мод. · 34&nbsp;000 ₽</option>
                     <option value="68000">ВРУ/ГРЩ с АВР · 68&nbsp;000 ₽</option>
@@ -136,7 +136,7 @@
               <div class="calc__two-col">
                 <div class="form-field">
                   <label class="form-field__label" for="calc-foundation">Тип фундамента</label>
-                  <select class="form-field__select" id="calc-foundation">
+                  <select class="form-field__select calc__price" id="calc-foundation">
                     <option value="0">Не требуется</option>
                     <option value="5800">Ленточный · 5&nbsp;800 ₽/м²</option>
                     <option value="7400" selected>Плита ЖБ · 7&nbsp;400 ₽/м²</option>
@@ -144,7 +144,7 @@
                 </div>
                 <div class="form-field">
                   <label class="form-field__label" for="calc-walls">Конструктив стен и коробки</label>
-                  <select class="form-field__select" id="calc-walls">
+                  <select class="form-field__select calc__price" id="calc-walls">
                     <option value="22000">Газобетон · 22&nbsp;000 ₽/м²</option>
                     <option value="28500" selected>Кирпич/керамика · 28&nbsp;500 ₽/м²</option>
                     <option value="24000">Металлокаркас · 24&nbsp;000 ₽/м²</option>
@@ -161,11 +161,11 @@
               </label>
               <label class="calc__checkbox">
                 <input type="checkbox" id="calc-grounding" checked>
-                <span>Монтаж глубинного контура заземления и молниезащиты (+18 000 ₽)</span>
+                <span>Монтаж глубинного контура заземления и молниезащиты <span class="calc__price">(+18&nbsp;000&nbsp;₽)</span></span>
               </label>
               <label class="calc__checkbox">
                 <input type="checkbox" id="calc-project">
-                <span>Разработка инженерного проекта ЭОМ / КЖ (+15 000 ₽)</span>
+                <span>Разработка инженерного проекта ЭОМ / КЖ <span class="calc__price">(+15&nbsp;000&nbsp;₽)</span></span>
               </label>
             </div>
           </form>

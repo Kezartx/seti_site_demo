@@ -22,8 +22,9 @@
   display: inline-block;
   background-color: var(--color-primary);
   color: var(--color-white);
+  font-family: var(--font-accent);
   font-size: 20px;
-  font-weight: 900;
+  font-weight: 700;
   padding: 6px 14px;
   border-radius: var(--radius-sm);
   margin-bottom: 14px;
@@ -108,7 +109,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  font-family: inherit;
+  font-family: var(--font-inter);
   font-size: 16px;
   font-weight: 800;
   color: var(--color-text);

@@ -16,6 +16,14 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: 'Roboto';
+  src: url('../fonts/Roboto-Bold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
 :root {
   /* Основные фирменные цвета компании «СЕТИ» */
   --color-primary: #005b96;          /* Основной синий цвет */
@@ -36,7 +44,9 @@
   --radius-md: 12px;
 
   /* Типографика и контейнеры */
-  --font-main: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-inter: 'Inter', sans-serif;
+  --font-main: 'Segoe UI', var(--font-inter);
+  --font-accent: 'Roboto', var(--font-inter);
   --container-width: 1200px;
   --panel-padding: clamp(16px, 4vw, 28px);
   --header-offset: 92px;
@@ -69,6 +79,12 @@ body.page {
   display: flex;
   flex-direction: column;
   overflow-wrap: anywhere;
+}
+
+h1, h2, h3, h4, h5, h6,
+.logo__box,
+.logo__title {
+  font-family: var(--font-inter);
 }
 
 button {
@@ -385,6 +401,7 @@ ul {
   display: inline-block;
   align-self: flex-start;
   padding: 4px 10px;
+  font-family: var(--font-accent);
   font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;

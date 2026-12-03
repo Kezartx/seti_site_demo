@@ -90,6 +90,10 @@
   flex-grow: 1;
 }
 
+.calc__price {
+  font-family: var(--font-inter);
+}
+
 .calc__options {
   display: flex;
   flex-direction: column;
@@ -126,8 +130,9 @@
 
 .calc__summary-badge {
   display: inline-block;
+  font-family: var(--font-accent);
   font-size: 11px;
-  font-weight: 800;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.7px;
   background-color: rgba(255, 255, 255, 0.16);
@@ -167,6 +172,7 @@
 }
 
 .calc__breakdown-item strong {
+  font-family: var(--font-inter);
   white-space: nowrap;
   text-align: right;
 }
